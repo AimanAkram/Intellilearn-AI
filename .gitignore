@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+backend/data/*.csv
+backend/artifacts/*
+!backend/artifacts/.gitkeep
